@@ -1,0 +1,34 @@
+FSK order,seed,channel condition,expected,decoded
+2,1,PCM WAV,OK,OK
+2,1,leading silence,OK,OK
+2,1,"echo, gain, noise, bandpass, DC",OK,OK
+2,1,48 kHz resampling + stereo,OK,OK
+2,42,PCM WAV,Hi!,Hi!
+2,42,leading silence,Hi!,Hi!
+2,42,"echo, gain, noise, bandpass, DC",Hi!,Hi!
+2,42,48 kHz resampling + stereo,Hi!,Hi!
+4,1,PCM WAV,OK,OK
+4,1,leading silence,OK,OK
+4,1,"echo, gain, noise, bandpass, DC",OK,OK
+4,1,48 kHz resampling + stereo,OK,OK
+4,42,PCM WAV,Hi!,Hi!
+4,42,leading silence,Hi!,Hi!
+4,42,"echo, gain, noise, bandpass, DC",Hi!,Hi!
+4,42,48 kHz resampling + stereo,Hi!,Hi!
+8,1,PCM WAV,OK,OK
+8,1,leading silence,OK,OK
+8,1,"echo, gain, noise, bandpass, DC",OK,OK
+8,1,48 kHz resampling + stereo,OK,OK
+8,42,PCM WAV,Hi!,Hi!
+8,42,leading silence,Hi!,Hi!
+8,42,"echo, gain, noise, bandpass, DC",Hi!,Hi!
+8,42,48 kHz resampling + stereo,Hi!,Hi!
+2,0,"clipping, channel 0000000",A,A
+4,4294967295,"clipping, channel 9876543",FHSS,FHSS
+8,7,"clipping, channel 7654321",A,A
+4,42,silence,reject,reject
+4,42,truncated frame,reject,reject
+4,43,wrong seed,reject,reject
+2,42,wrong category,reject,reject
+4,42,payload corruption,reject,reject
+4,42,unrelated tone,reject,reject
