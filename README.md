@@ -116,3 +116,7 @@ The Python regression suite provides the reported 33-case digital test results a
 | `test_fhss_gui.m` | Desktop MATLAB GUI generation, WAV import and spectrogram smoke tests |
 | `loopback.py` | Python implementation, WAV I/O, regression suite and visualization |
 | `examples/` | Reference audio, spectrogram and test results |
+
+
+
+Sina Zehtaban & Oguzhan Oguz
