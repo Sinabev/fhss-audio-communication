@@ -4,7 +4,7 @@ An audio-frequency communication system that transmits ASCII text using pseudora
 
 ![4-FSK transmission of OK](examples/spectrogram.png)
 
-*The 700 Hz pilot precedes a short binary-FSK header, eight frequency-hopped payload symbols, and the 1.5 kHz end marker.*
+*The 700 Hz pilot precedes a short binary-FSK header, eight frequency-hopped payload symbols, and the 1.5 kHz end marker*
 
 ## Try the modem
 
