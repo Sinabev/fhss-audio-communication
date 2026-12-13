@@ -100,7 +100,7 @@ The second test requires desktop MATLAB graphics. It invokes transmitter generat
 
 The Python regression suite provides the reported 33-case digital test results and is the continuous-integration test target. The MATLAB commands above exercise the modem and graphical interfaces independently. Acoustic reception depends on the speaker, microphone, operating-system audio processing, interference and recording duration; the synthetic tests characterize digital decoding under controlled signal impairments rather than physical transmission range.
 
-## Source files
+## Source files 
 
 | File | Responsibility |
 |---|---|
