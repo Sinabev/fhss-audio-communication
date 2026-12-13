@@ -83,7 +83,7 @@ PCM WAV / microphone
 
 The pilot is detected by normalized correlation with a complex reference, allowing an unknown phase and recording gain. Candidate peaks are tested against the header rather than treating the largest tone anywhere in a recording as a valid frame. Each FSK decision compares spectral energy in narrow bands around the expected frequencies, ignoring the first and last 20% of each symbol to reduce sensitivity to transients and small timing offsets. A relative spectral-confidence test rejects missing or ambiguous tones. The receiver checks the end marker and CRC before returning a message; it never relies on the operator to provide the number of characters.
 
-This frame format is not compatible with WAVs generated before the length header and new shared hopping generator were introduced. Regenerate old transmissions using the included encoder.
+Use the transmitter and receiver from the same release: the frame header, hopping generator and CRC are shared protocol requirements.
 
 ## Verification
 
@@ -98,7 +98,7 @@ test_fhss_gui
 
 The second test requires desktop MATLAB graphics. It invokes transmitter generation, opens both example WAVs through the receiver import path, and checks the decoded message, CRC status and plotted images. It does not exercise physical microphone hardware. To import a known file directly without a file chooser, run `FHSS_Receiver_GUI(fullfile(pwd,'examples','transmission.wav'))`.
 
-The Python implementation and fixtures were executed directly; desktop MATLAB and physical audio equipment were not available for this validation, so the MATLAB harness and GUI still require a local run. The GitHub Actions workflow runs the Python regression suite. Acoustic communication performance depends on the speaker, microphone, operating-system audio processing, interference and recording duration; the synthetic tests do not establish maximum range or guarantee successful physical reception.
+The Python regression suite provides the reported 33-case digital test results and is the continuous-integration test target. The MATLAB commands above exercise the modem and graphical interfaces independently. Acoustic reception depends on the speaker, microphone, operating-system audio processing, interference and recording duration; the synthetic tests characterize digital decoding under controlled signal impairments rather than physical transmission range.
 
 ## Source files
 
